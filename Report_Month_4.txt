@@ -1,0 +1,12 @@
+      Date  Time Patient ID   Patient Name      Sickeness Medicine  Total Next Appointment (Yes/No)  Appointment Date   Remarks
+2024-04-26 01:22       P001          Jason    no sickness  panadol  10000                        no               NaN        no
+2024-04-26 01:27       P010           chew     High fewer  panadol   1020                        no               NaN no remark
+2024-04-26 01:27       P011 Cheng Zheng DE     High Fewer  Panadol     90                       NaN               NaN       idk
+2024-04-26 01:36       P023            asd             ad       ad    124                        no               NaN         .
+2024-04-26 01:36       P024          razer       logitech     nope    245                       NaN               NaN no remark
+2024-04-28 23:10       P005   Cheng Za Za  Covid nineteen  Panadol    130                        no               NaN      none
+2024-04-28 23:12       P005    Cheng Za Za       Diabetes  panadol   1000                        no               NaN        no
+2024-04-28 23:14       P005    Cheng Za Za       Diabetes Panadol     900                        no               NaN        no
+2024-04-28 23:10       P005 Cheng Zheng de       diabetes  panadol   1320                       NaN               NaN      none
+2024-04-28 23:17       P005 Cheng Zheng de       Covid 19  Panadol   1923                        no               NaN      none
+2024-09-11 01:28       P001          Jason       Diabetes  panadol    100                        no               NaN      none
